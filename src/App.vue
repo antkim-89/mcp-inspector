@@ -1,6 +1,6 @@
 <template>
   <div id="app">
-    <el-container class="main-container">
+    <el-container class="main-container" direction="vertical">
       <StatusHeader :isConnected="isConnected" />
 
       <el-main>
